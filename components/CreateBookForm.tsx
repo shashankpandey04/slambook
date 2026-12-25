@@ -243,7 +243,7 @@ export default function CreateBookForm() {
                   {titlePreview}
                 </h3>
                 <p className="text-xs font-mono text-stone-500 truncate">
-                  slambook.shashankpandey04.me/b/{slugPreview}
+                  myslambook.vercel.app/b/{slugPreview}
                 </p>
               </div>
 

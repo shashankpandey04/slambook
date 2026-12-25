@@ -16,7 +16,7 @@ export async function createSlambookPasskey(slug: string, title: string) {
   const rpID =
     typeof window !== 'undefined' && window.location.hostname === 'localhost'
       ? 'localhost'
-      : 'slambook.shashankpandey04.me';
+      : 'myslambook.vercel.app';
 
   const credential = await startRegistration({
     optionsJSON: {

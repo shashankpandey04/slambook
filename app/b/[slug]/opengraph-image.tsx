@@ -104,7 +104,7 @@ export default async function OpengraphImage({
               border: '1px solid #e7e5e4',
             }}
           >
-            slambook.shashankpandey04.me/b/{slug}
+            myslambook.vercel.app/b/{slug}
           </div>
         </div>
 

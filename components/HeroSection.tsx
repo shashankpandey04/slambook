@@ -25,7 +25,7 @@ export default function HeroSection() {
           <p className="text-base sm:text-lg text-stone-600 leading-relaxed max-w-lg">
             Claim your link on{' '}
             <span className="font-mono text-sm bg-white/90 px-1.5 py-0.5 rounded-md border border-stone-200 text-stone-700">
-              slambook.shashankpandey04.me
+              myslambook.vercel.app
             </span>
             . Friends sign and doodle on a public wall, while their messages stay
             locked behind your 4-digit PIN.

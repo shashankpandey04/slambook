@@ -16,7 +16,7 @@ const caveat = Caveat({
   display: 'swap',
 });
 
-const siteUrl = 'https://slambook.shashankpandey04.me';
+const siteUrl = 'https://myslambook.vercel.app';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

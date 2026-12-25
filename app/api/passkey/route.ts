@@ -48,10 +48,10 @@ function getAdminClient() {
 
 function getRpContext(req: NextRequest) {
   const rpID =
-    req.nextUrl.hostname === 'localhost' ? 'localhost' : 'slambook.shashankpandey04.me';
+    req.nextUrl.hostname === 'localhost' ? 'localhost' : 'myslambook.vercel.app';
   const origin =
     req.headers.get('origin') ??
-    (rpID === 'localhost' ? 'http://localhost:3000' : 'https://slambook.shashankpandey04.me');
+    (rpID === 'localhost' ? 'http://localhost:3000' : 'https://myslambook.vercel.app');
   return { rpID, origin };
 }
 

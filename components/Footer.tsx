@@ -19,7 +19,7 @@ export default function Footer() {
         <p className="flex items-center gap-1.5">
           <span>Made with</span>
           <Heart size={13} weight="fill" className="text-[#F05A3E]" />
-          <span>by Shashank · slambook.shashankpandey04.me</span>
+          <span>by Shashank · shashankpandey04.me</span>
         </p>
 
         <div className="flex items-center gap-4 font-medium">

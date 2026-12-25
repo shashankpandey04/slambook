@@ -14,7 +14,7 @@ const STEPS = [
       'Pick a book title, claim your custom slug at /b/your-name, and set a 4-digit PIN. Supabase hashes it inside Postgres before saving.',
     icon: Key,
     accent: 'text-[#F05A3E] bg-rose-100/80 border-rose-200',
-    note: 'slambook.shashankpandey04.me/b/aarav-26',
+    note: 'myslambook.vercel.app/b/aarav-26',
   },
   {
     number: '02',
